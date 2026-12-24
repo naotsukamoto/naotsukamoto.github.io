@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-23T22:28:14.323Z",
+  "updatedAt": "2026-12-24T22:24:16.041Z",
   "running": {
-    "weekKm": 27.08,
-    "monthKm": 170.66,
-    "yearKm": 1943.22,
-    "monthRunCount": 22,
+    "weekKm": 34.49,
+    "monthKm": 178.07,
+    "yearKm": 1950.63,
+    "monthRunCount": 25,
     "weekTargetKm": 70,
-    "updatedLabel": "Updated Dec 24",
-    "comparisonLabel": "+43% vs Nov 1–24"
+    "updatedLabel": "Updated Dec 25",
+    "comparisonLabel": "+41% vs Nov 1–25"
   }
 }
